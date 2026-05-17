@@ -1,0 +1,1188 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>PM Sheet & Budgeting Sheet · Contoh Referensi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --teal-deep: #000c0c;
+  --teal-brand: #019eab;
+  --teal-accent: #2BA39B;
+  --teal-bright: #43C5B9;
+  --mint: #B5E8D0;
+  --mint-soft: #D5F0E0;
+  --cream: #F7F8F5;
+  --cream-pure: #FAFAF7;
+  --ink: #1F2937;
+  --ink-soft: #4B5563;
+  --ink-faint: #94A3B8;
+  --sun: #F5C842;
+  --sun-soft: #FEF3C7;
+  --coral: #E8754A;
+  --coral-soft: #FEE2E2;
+  --leaf: #7EA84B;
+  --leaf-soft: #DCFCE7;
+  --line: #E5EAE7;
+  --line-soft: #F1F5F4;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--cream);
+  font-size: 14px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 40px 32px 60px;
+}
+
+/* ─── HEADER ─── */
+header.doc-head {
+  border-bottom: 3px solid var(--teal-brand);
+  padding-bottom: 24px;
+  margin-bottom: 28px;
+}
+.brand-line {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 18px;
+}
+.brand-mark {
+  font-weight: 800; font-size: 1rem;
+  color: var(--teal-deep);
+}
+.brand-mark .br { color: var(--sun); }
+.doc-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--teal-brand);
+  background: var(--mint-soft);
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+h1.doc-title {
+  margin: 0 0 4px;
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--teal-deep);
+}
+.doc-sub {
+  font-size: 14px;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+/* ─── PROJECT META ─── */
+.project-meta {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  margin-top: 18px;
+  overflow: hidden;
+}
+.meta-cell {
+  padding: 12px 16px;
+  border-right: 1px solid var(--line);
+}
+.meta-cell:last-child { border-right: none; }
+.meta-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-bottom: 4px;
+}
+.meta-value {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+/* ─── DISCLAIMER ─── */
+.disclaimer {
+  background: var(--sun-soft);
+  border-left: 4px solid var(--sun);
+  padding: 14px 18px;
+  border-radius: 4px;
+  margin: 24px 0 24px;
+  font-size: 13px;
+  color: var(--ink);
+  line-height: 1.65;
+}
+.disclaimer strong { color: var(--coral); }
+
+/* ─── ROLE LEGEND ─── */
+.role-legend {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px 18px;
+  margin-bottom: 8px;
+  font-size: 12px;
+}
+.role-legend-title {
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-bottom: 10px;
+}
+.role-legend-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+}
+.role-legend-item {
+  display: flex; flex-direction: column;
+}
+.role-legend-code {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--teal-brand);
+}
+.role-legend-desc {
+  font-size: 11.5px;
+  color: var(--ink-soft);
+  margin-top: 2px;
+}
+
+/* ─── TABS ─── */
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin: 24px 0 0;
+  padding: 0 4px;
+  border-bottom: 2px solid var(--teal-brand);
+  position: relative;
+  z-index: 0;
+}
+.tab {
+  padding: 11px 22px;
+  background: var(--line-soft);
+  color: var(--ink-soft);
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid var(--line);
+  border-bottom: none;
+  border-radius: 8px 8px 0 0;
+  font-size: 13px;
+  transition: all 180ms ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: inherit;
+}
+.tab:hover { background: var(--mint-soft); color: var(--teal-brand); }
+.tab.active {
+  background: white;
+  color: var(--teal-brand);
+  border-color: var(--teal-brand);
+  border-bottom: 2px solid white;
+  margin-bottom: -2px;
+  position: relative;
+  z-index: 2;
+}
+.tab-icon {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  background: var(--teal-brand);
+  color: white;
+  padding: 2px 7px;
+  border-radius: 3px;
+  font-weight: 700;
+}
+.tab.active .tab-icon { background: var(--sun); color: var(--teal-deep); }
+
+.sheet {
+  display: none;
+  background: white;
+  border: 1px solid var(--teal-brand);
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+  padding: 8px;
+  margin-bottom: 24px;
+}
+.sheet.active { display: block; }
+
+/* ─── SECTION ─── */
+section.pm-section {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 22px 26px;
+  margin-bottom: 18px;
+}
+section.pm-section:last-child { margin-bottom: 8px; }
+
+.section-head {
+  display: flex; align-items: baseline; justify-content: space-between;
+  border-bottom: 1px solid var(--line-soft);
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+.section-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--teal-brand);
+  margin-right: 12px;
+}
+h2.section-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--teal-deep);
+  margin: 0;
+  display: inline-block;
+}
+.section-meta {
+  font-size: 12px;
+  color: var(--ink-soft);
+  font-weight: 500;
+}
+.section-desc {
+  font-size: 13px;
+  color: var(--ink-soft);
+  margin: 0 0 14px;
+  line-height: 1.6;
+}
+
+/* ─── LEGEND ─── */
+.legend {
+  display: flex; gap: 14px; flex-wrap: wrap;
+  margin: 10px 0 16px;
+  padding: 10px 14px;
+  background: var(--cream-pure);
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  font-size: 12px;
+}
+.legend-item {
+  display: inline-flex; align-items: center; gap: 6px;
+}
+.legend-chip {
+  display: inline-block;
+  width: 22px; height: 22px;
+  border-radius: 4px;
+  text-align: center;
+  line-height: 22px;
+  font-weight: 700;
+  font-size: 11px;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* ─── TABLE ─── */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 12.5px;
+}
+thead th {
+  background: var(--teal-deep);
+  color: white;
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 10px 12px;
+  text-align: left;
+  white-space: nowrap;
+}
+thead th:first-child { border-radius: 6px 0 0 0; }
+thead th:last-child { border-radius: 0 6px 0 0; }
+tbody td {
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--line-soft);
+  color: var(--ink);
+  vertical-align: middle;
+}
+tbody tr:last-child td:first-child { border-radius: 0 0 0 6px; }
+tbody tr:last-child td:last-child { border-radius: 0 0 6px 0; }
+
+/* ─── RACI TABLE ─── */
+.raci-table thead th { text-align: center; min-width: 70px; }
+.raci-table thead th:first-child { text-align: left; min-width: 320px; }
+.raci-table tbody td { text-align: center; }
+.raci-table tbody td:first-child {
+  text-align: left;
+  font-weight: 600;
+  color: var(--ink);
+}
+.raci-task-id {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  color: var(--ink-faint);
+  font-weight: 500;
+  margin-right: 6px;
+}
+.raci-cell {
+  display: inline-block;
+  width: 26px; height: 26px;
+  border-radius: 4px;
+  line-height: 26px;
+  font-weight: 700;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+}
+.raci-cell + .raci-cell { margin-left: 3px; }
+.raci-R { background: var(--teal-brand); color: white; }
+.raci-A { background: var(--sun); color: var(--teal-deep); }
+.raci-C { background: var(--mint); color: var(--teal-deep); }
+.raci-I { background: var(--line); color: var(--ink-soft); }
+
+/* ─── TIMELINE TABLE ─── */
+.timeline-table tbody tr.week-row td {
+  background: var(--teal-deep);
+  color: white;
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 6px 12px;
+}
+.timeline-table .task-id {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  color: var(--ink-faint);
+}
+.timeline-table .task-name {
+  font-weight: 600;
+  color: var(--ink);
+}
+.timeline-table .date {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+.owner-chip {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-family: 'JetBrains Mono', monospace;
+  letter-spacing: 0.04em;
+}
+.owner-PM { background: var(--mint); color: var(--teal-deep); }
+.owner-SPV { background: #EDE9FE; color: #5B21B6; }
+.owner-LQ { background: #FCE7F3; color: #9D174D; }
+.owner-TH { background: #FFEDD5; color: #9A3412; }
+.owner-PO { background: #CCFBF1; color: #115E59; }
+
+.status-chip {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 10px;
+  letter-spacing: 0.03em;
+}
+.status-done { background: var(--leaf-soft); color: #166534; }
+.status-progress { background: var(--sun-soft); color: #92400E; }
+.status-notstarted { background: var(--line); color: var(--ink-soft); }
+.status-atrisk { background: var(--coral-soft); color: #991B1B; }
+
+.notes-cell {
+  font-size: 11.5px;
+  color: var(--ink-soft);
+  font-style: italic;
+}
+
+/* ─── RISK TABLE ─── */
+.risk-table .risk-id {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  color: var(--ink-faint);
+}
+.risk-table .risk-name {
+  font-weight: 600;
+  color: var(--ink);
+}
+.risk-chip {
+  display: inline-block;
+  width: 24px; height: 24px;
+  border-radius: 4px;
+  line-height: 24px;
+  font-weight: 700;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  text-align: center;
+}
+.risk-L { background: var(--leaf-soft); color: #166534; }
+.risk-M { background: var(--sun-soft); color: #92400E; }
+.risk-H { background: var(--coral-soft); color: #991B1B; }
+.mitigation-cell {
+  font-size: 12px;
+  color: var(--ink);
+  line-height: 1.55;
+}
+
+/* ─── BUDGET TABLES ─── */
+.budget-table .num {
+  font-family: 'JetBrains Mono', monospace;
+  text-align: right;
+  font-weight: 600;
+  color: var(--ink);
+  font-size: 12.5px;
+  white-space: nowrap;
+}
+.budget-table .num.positive { color: var(--leaf); }
+.budget-table .num.negative { color: var(--coral); }
+.budget-table .num.muted { color: var(--ink-faint); font-weight: 500; }
+.budget-table .label {
+  font-weight: 600;
+}
+.budget-table tr.total-row td {
+  background: var(--mint-soft);
+  font-weight: 800;
+  color: var(--teal-deep);
+  border-top: 2px solid var(--teal-brand);
+}
+.budget-table thead th { text-align: left; }
+.budget-table thead th.num-col { text-align: right; }
+.budget-table .pos-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  color: var(--ink-faint);
+  margin-right: 6px;
+}
+
+.margin-status {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 10px;
+  letter-spacing: 0.03em;
+}
+.margin-status.ontarget { background: var(--leaf-soft); color: #166534; }
+.margin-status.below { background: var(--coral-soft); color: #991B1B; }
+.margin-status.above { background: var(--mint-soft); color: var(--teal-brand); }
+
+.bignum-box {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.bignum-cell {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+.bignum-cell .bn-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-bottom: 6px;
+}
+.bignum-cell .bn-value {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--teal-deep);
+  font-family: 'JetBrains Mono', monospace;
+}
+.bignum-cell .bn-unit {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-soft);
+  margin-left: 3px;
+}
+.bignum-cell.accent .bn-value { color: var(--leaf); }
+
+/* ─── FOOTER ─── */
+footer.doc-foot {
+  margin-top: 24px;
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+  font-size: 11px;
+  color: var(--ink-soft);
+  text-align: center;
+  line-height: 1.6;
+  font-style: italic;
+}
+
+/* ─── PRINT ─── */
+@media print {
+  body { background: white; }
+  .container { padding: 16px; max-width: 100%; }
+  section.pm-section { page-break-inside: avoid; box-shadow: none; }
+  .disclaimer { page-break-after: avoid; }
+  .tabs { display: none; }
+  .sheet { display: block !important; border: none; padding: 0; }
+  .sheet:not(.active) { page-break-before: always; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="doc-head">
+    <div class="brand-line">
+      <div class="brand-mark"><span class="br">&lt;/</span>Rakamin</div>
+      <span class="doc-tag">Reference · Contoh Struktur</span>
+    </div>
+    <h1 class="doc-title">PM Sheet dan Budgeting Sheet</h1>
+    <p class="doc-sub">Contoh struktur dan format berdasarkan kasus fiktif yang berbeda dari asesmen Anda</p>
+
+    <div class="project-meta">
+      <div class="meta-cell">
+        <div class="meta-label">Project (fiktif)</div>
+        <div class="meta-value">Operational Excellence Training</div>
+      </div>
+      <div class="meta-cell">
+        <div class="meta-label">Klien (fiktif)</div>
+        <div class="meta-value">PT Mitra Industri Nusantara</div>
+      </div>
+      <div class="meta-cell">
+        <div class="meta-label">Periode Tracking</div>
+        <div class="meta-value">Maret 2025 (4 minggu)</div>
+      </div>
+      <div class="meta-cell">
+        <div class="meta-label">Struktur Program</div>
+        <div class="meta-value">2 batch · 2 hari per batch</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="disclaimer">
+    <strong>Catatan untuk Kandidat.</strong> Dokumen ini adalah <strong>contoh struktur berdasarkan kasus fiktif yang berbeda</strong> dari yang Anda terima. Tujuannya menunjukkan <strong>format dan kedalaman</strong> PM Sheet dan Budgeting Sheet yang baik, bukan jawaban. Adopt struktur dan format, namun gunakan konteks dan keputusan dari kasus Anda sendiri. Peran ditampilkan dalam inisial untuk menghindari kebingungan dengan tim asesmen Anda.
+  </div>
+
+  <div class="role-legend">
+    <div class="role-legend-title">Legenda Peran (Berlaku untuk Kedua Sheet)</div>
+    <div class="role-legend-grid">
+      <div class="role-legend-item">
+        <span class="role-legend-code">SPV</span>
+        <span class="role-legend-desc">Senior Consultant / Atasan</span>
+      </div>
+      <div class="role-legend-item">
+        <span class="role-legend-code">PM</span>
+        <span class="role-legend-desc">Project Manager</span>
+      </div>
+      <div class="role-legend-item">
+        <span class="role-legend-code">LQ</span>
+        <span class="role-legend-desc">Learning Quality (koordinasi trainer)</span>
+      </div>
+      <div class="role-legend-item">
+        <span class="role-legend-code">TH</span>
+        <span class="role-legend-desc">Talent Hiring</span>
+      </div>
+      <div class="role-legend-item">
+        <span class="role-legend-code">PO</span>
+        <span class="role-legend-desc">Project Operation</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" data-sheet="pm-sheet">
+      <span class="tab-icon">PM</span>
+      <span>PM Sheet</span>
+    </button>
+    <button class="tab" data-sheet="budgeting-sheet">
+      <span class="tab-icon">BS</span>
+      <span>Budgeting Sheet</span>
+    </button>
+  </div>
+
+  <!-- ═══════════ TAB 1: PM SHEET ═══════════ -->
+  <div class="sheet active" id="pm-sheet">
+
+    <!-- 01 · RACI MATRIX -->
+    <section class="pm-section">
+      <div class="section-head">
+        <div>
+          <span class="section-num">01</span>
+          <h2 class="section-title">Matriks RACI</h2>
+        </div>
+        <span class="section-meta">7 tugas × 5 peran</span>
+      </div>
+      <p class="section-desc">Memetakan tanggung jawab setiap tugas ke peran fungsional. Setiap baris minimal punya satu <strong>A</strong> (penanggung jawab utama) dan satu <strong>R</strong> (pelaksana). Catatan: LQ adalah pintu koordinasi ke trainer, sehingga tugas-tugas yang melibatkan trainer (validasi konten, briefing, delivery) memiliki LQ sebagai pelaksana.</p>
+
+      <div class="legend">
+        <span class="legend-item"><span class="legend-chip raci-R">R</span> <strong>Responsible</strong> · Pelaksana</span>
+        <span class="legend-item"><span class="legend-chip raci-A">A</span> <strong>Accountable</strong> · Penanggung jawab utama</span>
+        <span class="legend-item"><span class="legend-chip raci-C">C</span> <strong>Consulted</strong> · Dimintai pendapat</span>
+        <span class="legend-item"><span class="legend-chip raci-I">I</span> <strong>Informed</strong> · Diberi informasi</span>
+      </div>
+
+      <table class="raci-table">
+        <thead>
+          <tr>
+            <th>Tugas</th>
+            <th>PM</th>
+            <th>SPV</th>
+            <th>LQ</th>
+            <th>TH</th>
+            <th>PO</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="raci-task-id">T01</span>Persiapan dan kick-off internal</td>
+            <td><span class="raci-cell raci-A">A</span><span class="raci-cell raci-R">R</span></td>
+            <td><span class="raci-cell raci-C">C</span></td>
+            <td><span class="raci-cell raci-I">I</span></td>
+            <td><span class="raci-cell raci-I">I</span></td>
+            <td><span class="raci-cell raci-I">I</span></td>
+          </tr>
+          <tr>
+            <td><span class="raci-task-id">T02</span>Pengembangan modul dan materi training</td>
+            <td><span class="raci-cell raci-A">A</span></td>
+            <td><span class="raci-cell raci-I">I</span></td>
+            <td><span class="raci-cell raci-R">R</span></td>
+            <td><span class="raci-cell raci-I">I</span></td>
+            <td><span class="raci-cell raci-I">I</span></td>
+          </tr>
+          <tr>
+            <td><span class="raci-task-id">T03</span>Validasi konten dan briefing trainer untuk delivery</td>
+            <td><span class="raci-cell raci-A">A</span></td>
+            <td><span class="raci-cell raci-I">I</span></td>
+            <td><span class="raci-cell raci-R">R</span></td>
+            <td><span class="raci-cell raci-I">I</span></td>
+            <td><span class="raci-cell raci-I">I</span></td>
+          </tr>
+          <tr>
+            <td><span class="raci-task-id">T04</span>Koordinasi tempat, peralatan, dan peserta</td>
+            <td><span class="raci-cell raci-A">A</span></td>
+            <td><span class="raci-cell raci-I">I</span></td>
+            <td><span class="raci-cell raci-I">I</span></td>
+            <td><span class="raci-cell raci-I">I</span></td>
+            <td><span class="raci-cell raci-R">R</span></td>
+          </tr>
+          <tr>
+            <td><span class="raci-task-id">T05</span>Penyelenggaraan Hari 1 dan Hari 2</td>
+            <td><span class="raci-cell raci-A">A</span></td>
+            <td><span class="raci-cell raci-I">I</span></td>
+            <td><span class="raci-cell raci-R">R</span></td>
+            <td><span class="raci-cell raci-I">I</span></td>
+            <td><span class="raci-cell raci-R">R</span></td>
+          </tr>
+          <tr>
+            <td><span class="raci-task-id">T06</span>Pengumpulan ServQual dan feedback peserta</td>
+            <td><span class="raci-cell raci-A">A</span></td>
+            <td><span class="raci-cell raci-I">I</span></td>
+            <td><span class="raci-cell raci-C">C</span></td>
+            <td><span class="raci-cell raci-I">I</span></td>
+            <td><span class="raci-cell raci-R">R</span></td>
+          </tr>
+          <tr>
+            <td><span class="raci-task-id">T07</span>Laporan penutup dan evaluasi program</td>
+            <td><span class="raci-cell raci-A">A</span><span class="raci-cell raci-R">R</span></td>
+            <td><span class="raci-cell raci-C">C</span></td>
+            <td><span class="raci-cell raci-C">C</span></td>
+            <td><span class="raci-cell raci-I">I</span></td>
+            <td><span class="raci-cell raci-C">C</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 02 · TIMELINE -->
+    <section class="pm-section">
+      <div class="section-head">
+        <div>
+          <span class="section-num">02</span>
+          <h2 class="section-title">Timeline dan Pelacak Tugas</h2>
+        </div>
+        <span class="section-meta">4 minggu · 14 tugas</span>
+      </div>
+      <p class="section-desc">Daftar tugas per minggu untuk persiapan, penyelenggaraan, dan penutupan kedua batch. Granularitas pada level tugas operasional. Koordinasi ke trainer dilakukan melalui LQ.</p>
+
+      <div class="legend">
+        <span class="legend-item"><span class="status-chip status-done">Selesai</span></span>
+        <span class="legend-item"><span class="status-chip status-progress">Berjalan</span></span>
+        <span class="legend-item"><span class="status-chip status-notstarted">Belum mulai</span></span>
+        <span class="legend-item"><span class="status-chip status-atrisk">Berisiko</span></span>
+      </div>
+
+      <table class="timeline-table">
+        <thead>
+          <tr>
+            <th style="width: 50px;">ID</th>
+            <th style="min-width: 280px;">Tugas</th>
+            <th style="width: 110px;">Pemilik</th>
+            <th style="width: 90px;">Mulai</th>
+            <th style="width: 90px;">Selesai</th>
+            <th style="width: 110px;">Status</th>
+            <th>Catatan</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="week-row"><td colspan="7">Minggu 1 · 3 - 7 Maret 2025 · Persiapan Batch 1</td></tr>
+
+          <tr>
+            <td><span class="task-id">M1.1</span></td>
+            <td class="task-name">Pengembangan modul dan materi training</td>
+            <td><span class="owner-chip owner-LQ">LQ</span></td>
+            <td class="date">3 Mar</td>
+            <td class="date">5 Mar</td>
+            <td><span class="status-chip status-done">Selesai</span></td>
+            <td class="notes-cell">Final v1.0</td>
+          </tr>
+          <tr>
+            <td><span class="task-id">M1.2</span></td>
+            <td class="task-name">Validasi konten dengan trainer (dikoordinasikan LQ)</td>
+            <td><span class="owner-chip owner-LQ">LQ</span></td>
+            <td class="date">5 Mar</td>
+            <td class="date">6 Mar</td>
+            <td><span class="status-chip status-done">Selesai</span></td>
+            <td class="notes-cell">2 revisi minor</td>
+          </tr>
+          <tr>
+            <td><span class="task-id">M1.3</span></td>
+            <td class="task-name">Briefing dan rehearsal trainer (difasilitasi LQ)</td>
+            <td><span class="owner-chip owner-LQ">LQ</span></td>
+            <td class="date">7 Mar</td>
+            <td class="date">7 Mar</td>
+            <td><span class="status-chip status-done">Selesai</span></td>
+            <td class="notes-cell">PM hadir untuk align</td>
+          </tr>
+          <tr>
+            <td><span class="task-id">M1.4</span></td>
+            <td class="task-name">Koordinasi tempat dan peserta Batch 1</td>
+            <td><span class="owner-chip owner-PO">PO</span></td>
+            <td class="date">5 Mar</td>
+            <td class="date">7 Mar</td>
+            <td><span class="status-chip status-done">Selesai</span></td>
+            <td class="notes-cell">20 peserta confirm</td>
+          </tr>
+
+          <tr class="week-row"><td colspan="7">Minggu 2 · 10 - 14 Maret 2025 · Penyelenggaraan dan Closing Batch 1</td></tr>
+
+          <tr>
+            <td><span class="task-id">M2.1</span></td>
+            <td class="task-name">Penyelenggaraan Batch 1 Hari 1 dan Hari 2</td>
+            <td><span class="owner-chip owner-LQ">LQ</span> <span class="owner-chip owner-PO">PO</span></td>
+            <td class="date">10 Mar</td>
+            <td class="date">11 Mar</td>
+            <td><span class="status-chip status-done">Selesai</span></td>
+            <td class="notes-cell">LQ monitor kualitas, PO logistik</td>
+          </tr>
+          <tr>
+            <td><span class="task-id">M2.2</span></td>
+            <td class="task-name">Pengumpulan ServQual dan NPS Batch 1</td>
+            <td><span class="owner-chip owner-PO">PO</span></td>
+            <td class="date">11 Mar</td>
+            <td class="date">12 Mar</td>
+            <td><span class="status-chip status-done">Selesai</span></td>
+            <td class="notes-cell">ServQual 96%, NPS 9.2</td>
+          </tr>
+          <tr>
+            <td><span class="task-id">M2.3</span></td>
+            <td class="task-name">Compile laporan dan insights Batch 1</td>
+            <td><span class="owner-chip owner-PM">PM</span></td>
+            <td class="date">13 Mar</td>
+            <td class="date">14 Mar</td>
+            <td><span class="status-chip status-progress">Berjalan</span></td>
+            <td class="notes-cell">Untuk closing meeting</td>
+          </tr>
+
+          <tr class="week-row"><td colspan="7">Minggu 3 · 17 - 21 Maret 2025 · Persiapan Batch 2</td></tr>
+
+          <tr>
+            <td><span class="task-id">M3.1</span></td>
+            <td class="task-name">Review pembelajaran Batch 1 dan refinement materi</td>
+            <td><span class="owner-chip owner-LQ">LQ</span></td>
+            <td class="date">17 Mar</td>
+            <td class="date">19 Mar</td>
+            <td><span class="status-chip status-notstarted">Belum mulai</span></td>
+            <td class="notes-cell">Bersama PM</td>
+          </tr>
+          <tr>
+            <td><span class="task-id">M3.2</span></td>
+            <td class="task-name">Validasi materi refinement dengan trainer</td>
+            <td><span class="owner-chip owner-LQ">LQ</span></td>
+            <td class="date">19 Mar</td>
+            <td class="date">20 Mar</td>
+            <td><span class="status-chip status-notstarted">Belum mulai</span></td>
+            <td class="notes-cell">Lebih cepat dari Batch 1</td>
+          </tr>
+          <tr>
+            <td><span class="task-id">M3.3</span></td>
+            <td class="task-name">Koordinasi tempat dan peserta Batch 2</td>
+            <td><span class="owner-chip owner-PO">PO</span></td>
+            <td class="date">17 Mar</td>
+            <td class="date">21 Mar</td>
+            <td><span class="status-chip status-notstarted">Belum mulai</span></td>
+            <td class="notes-cell">H-7 reminder ke peserta</td>
+          </tr>
+
+          <tr class="week-row"><td colspan="7">Minggu 4 · 24 - 28 Maret 2025 · Penyelenggaraan Batch 2 dan Closing Program</td></tr>
+
+          <tr>
+            <td><span class="task-id">M4.1</span></td>
+            <td class="task-name">Briefing dan rehearsal trainer Batch 2</td>
+            <td><span class="owner-chip owner-LQ">LQ</span></td>
+            <td class="date">24 Mar</td>
+            <td class="date">24 Mar</td>
+            <td><span class="status-chip status-notstarted">Belum mulai</span></td>
+            <td class="notes-cell">Refresh sesi praktik</td>
+          </tr>
+          <tr>
+            <td><span class="task-id">M4.2</span></td>
+            <td class="task-name">Penyelenggaraan Batch 2 Hari 1 dan Hari 2</td>
+            <td><span class="owner-chip owner-LQ">LQ</span> <span class="owner-chip owner-PO">PO</span></td>
+            <td class="date">25 Mar</td>
+            <td class="date">26 Mar</td>
+            <td><span class="status-chip status-notstarted">Belum mulai</span></td>
+            <td class="notes-cell">Target ServQual ≥ 95%</td>
+          </tr>
+          <tr>
+            <td><span class="task-id">M4.3</span></td>
+            <td class="task-name">Pengumpulan ServQual dan NPS Batch 2</td>
+            <td><span class="owner-chip owner-PO">PO</span></td>
+            <td class="date">26 Mar</td>
+            <td class="date">27 Mar</td>
+            <td><span class="status-chip status-notstarted">Belum mulai</span></td>
+            <td class="notes-cell">Final NPS pengukuran</td>
+          </tr>
+          <tr>
+            <td><span class="task-id">M4.4</span></td>
+            <td class="task-name">Laporan penutup program dan closing meeting</td>
+            <td><span class="owner-chip owner-PM">PM</span></td>
+            <td class="date">27 Mar</td>
+            <td class="date">28 Mar</td>
+            <td><span class="status-chip status-notstarted">Belum mulai</span></td>
+            <td class="notes-cell">Sertifikasi peserta dibagikan</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 03 · RISK REGISTER -->
+    <section class="pm-section">
+      <div class="section-head">
+        <div>
+          <span class="section-num">03</span>
+          <h2 class="section-title">Daftar Risiko</h2>
+        </div>
+        <span class="section-meta">5 risiko utama</span>
+      </div>
+      <p class="section-desc">Risiko utama yang teridentifikasi dari konteks proyek. Setiap risiko memiliki kemungkinan, dampak, mitigasi, dan pemilik.</p>
+
+      <div class="legend">
+        <span class="legend-item"><span class="legend-chip risk-L">L</span> <strong>Rendah</strong></span>
+        <span class="legend-item"><span class="legend-chip risk-M">M</span> <strong>Sedang</strong></span>
+        <span class="legend-item"><span class="legend-chip risk-H">H</span> <strong>Tinggi</strong></span>
+      </div>
+
+      <table class="risk-table">
+        <thead>
+          <tr>
+            <th style="width: 50px;">ID</th>
+            <th style="min-width: 240px;">Risiko</th>
+            <th style="width: 80px; text-align: center;">Kemungkinan</th>
+            <th style="width: 80px; text-align: center;">Dampak</th>
+            <th>Mitigasi</th>
+            <th style="width: 100px;">Pemilik</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="risk-id">R01</span></td>
+            <td class="risk-name">Materi kurang fit dengan konteks operasional klien, sehingga ServQual tidak tercapai</td>
+            <td style="text-align: center;"><span class="risk-chip risk-M">M</span></td>
+            <td style="text-align: center;"><span class="risk-chip risk-H">H</span></td>
+            <td class="mitigation-cell">Customization case study ke konteks manufaktur; pre-program survey ke peserta untuk identifikasi pain points; real-time observation oleh PM di hari pertama</td>
+            <td><span class="owner-chip owner-PM">PM</span></td>
+          </tr>
+          <tr>
+            <td><span class="risk-id">R02</span></td>
+            <td class="risk-name">Validasi materi terlambat karena jadwal trainer padat</td>
+            <td style="text-align: center;"><span class="risk-chip risk-L">L</span></td>
+            <td style="text-align: center;"><span class="risk-chip risk-M">M</span></td>
+            <td class="mitigation-cell">LQ block jadwal trainer 7 hari sebelum delivery; siapkan backup trainer di pool (koordinasi TH); LQ follow-up harian, eskalasi ke PM jika ada hambatan</td>
+            <td><span class="owner-chip owner-LQ">LQ</span> <span class="owner-chip owner-PM">PM</span></td>
+          </tr>
+          <tr>
+            <td><span class="risk-id">R03</span></td>
+            <td class="risk-name">Peserta dropout karena konflik dengan agenda operasional pabrik</td>
+            <td style="text-align: center;"><span class="risk-chip risk-M">M</span></td>
+            <td style="text-align: center;"><span class="risk-chip risk-M">M</span></td>
+            <td class="mitigation-cell">Coordinate dengan HC klien untuk lock attendance H-14; siapkan 2 peserta cadangan per batch; reminder ke atasan langsung peserta</td>
+            <td><span class="owner-chip owner-PO">PO</span></td>
+          </tr>
+          <tr>
+            <td><span class="risk-id">R04</span></td>
+            <td class="risk-name">Margin tertekan akibat permintaan customization mid-project dari klien</td>
+            <td style="text-align: center;"><span class="risk-chip risk-L">L</span></td>
+            <td style="text-align: center;"><span class="risk-chip risk-M">M</span></td>
+            <td class="mitigation-cell">Set ekspektasi scope dari awal; semua permintaan tambahan masuk ke scope addendum; variance tracking di Budgeting Sheet</td>
+            <td><span class="owner-chip owner-PM">PM</span></td>
+          </tr>
+          <tr>
+            <td><span class="risk-id">R05</span></td>
+            <td class="risk-name">Knowledge transfer tidak melembaga setelah training, sehingga NPS akhir program rendah</td>
+            <td style="text-align: center;"><span class="risk-chip risk-M">M</span></td>
+            <td style="text-align: center;"><span class="risk-chip risk-M">M</span></td>
+            <td class="mitigation-cell">Sesi virtual coaching 2 minggu pasca-batch; action plan peserta yang di-review oleh atasan langsung; sertifikasi diberikan dengan syarat completion action plan</td>
+            <td><span class="owner-chip owner-PM">PM</span> <span class="owner-chip owner-LQ">LQ</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <!-- ═══════════ TAB 2: BUDGETING SHEET ═══════════ -->
+  <div class="sheet" id="budgeting-sheet">
+
+    <!-- Summary cards -->
+    <section class="pm-section">
+      <div class="section-head">
+        <div>
+          <span class="section-num">00</span>
+          <h2 class="section-title">Ringkasan Anggaran Program</h2>
+        </div>
+        <span class="section-meta">Snapshot per 14 Maret 2025</span>
+      </div>
+
+      <div class="bignum-box">
+        <div class="bignum-cell">
+          <div class="bn-label">Total Pendapatan</div>
+          <div class="bn-value">160<span class="bn-unit">juta</span></div>
+        </div>
+        <div class="bignum-cell">
+          <div class="bn-label">Total Biaya</div>
+          <div class="bn-value">80.2<span class="bn-unit">juta</span></div>
+        </div>
+        <div class="bignum-cell accent">
+          <div class="bn-label">Total Margin</div>
+          <div class="bn-value">79.8<span class="bn-unit">juta</span></div>
+        </div>
+        <div class="bignum-cell accent">
+          <div class="bn-label">Margin Program</div>
+          <div class="bn-value">49.9<span class="bn-unit">%</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 · REVENUE RECAP -->
+    <section class="pm-section">
+      <div class="section-head">
+        <div>
+          <span class="section-num">01</span>
+          <h2 class="section-title">Rekap Pendapatan</h2>
+        </div>
+        <span class="section-meta">2 batch · Total kontrak IDR 160 juta</span>
+      </div>
+      <p class="section-desc">Pendapatan per batch dengan status invoice dan pembayaran.</p>
+
+      <table class="budget-table">
+        <thead>
+          <tr>
+            <th style="width: 80px;">Batch</th>
+            <th class="num-col" style="width: 130px;">Nilai (IDR)</th>
+            <th style="width: 120px;">Status Invoice</th>
+            <th style="width: 120px;">Tanggal Invoice</th>
+            <th style="width: 120px;">Status Pembayaran</th>
+            <th>Catatan</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="label">Batch 1</td>
+            <td class="num">80.000.000</td>
+            <td><span class="status-chip status-done">Terkirim</span></td>
+            <td class="num muted">5 Mar 2025</td>
+            <td><span class="status-chip status-done">Lunas</span></td>
+            <td class="notes-cell">Pembayaran 20 Mar 2025</td>
+          </tr>
+          <tr>
+            <td class="label">Batch 2</td>
+            <td class="num">80.000.000</td>
+            <td><span class="status-chip status-progress">Disiapkan</span></td>
+            <td class="num muted">akan dikirim 28 Mar</td>
+            <td><span class="status-chip status-notstarted">Pending</span></td>
+            <td class="notes-cell">Setelah closing meeting</td>
+          </tr>
+          <tr class="total-row">
+            <td class="label">TOTAL</td>
+            <td class="num">160.000.000</td>
+            <td colspan="4"></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 02 · COST BREAKDOWN -->
+    <section class="pm-section">
+      <div class="section-head">
+        <div>
+          <span class="section-num">02</span>
+          <h2 class="section-title">Rincian Biaya per Batch</h2>
+        </div>
+        <span class="section-meta">5 pos biaya · Plan vs Aktual / Forecast</span>
+      </div>
+      <p class="section-desc">Rincian biaya per batch dengan tracking varians antara rencana dan realisasi. Batch 1 menggunakan data aktual, Batch 2 menggunakan forecast.</p>
+
+      <table class="budget-table">
+        <thead>
+          <tr>
+            <th style="min-width: 200px;">Pos Biaya</th>
+            <th class="num-col" style="width: 110px;">Plan per Batch</th>
+            <th class="num-col" style="width: 110px;">Aktual Batch 1</th>
+            <th class="num-col" style="width: 110px;">Forecast Batch 2</th>
+            <th class="num-col" style="width: 110px;">Total Aktual + Forecast</th>
+            <th class="num-col" style="width: 90px;">Varians vs Plan</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="label"><span class="pos-tag">P01</span>Trainer fee</td>
+            <td class="num muted">25.000.000</td>
+            <td class="num">25.000.000</td>
+            <td class="num">25.000.000</td>
+            <td class="num">50.000.000</td>
+            <td class="num">0</td>
+          </tr>
+          <tr>
+            <td class="label"><span class="pos-tag">P02</span>Pengembangan materi</td>
+            <td class="num muted">5.000.000</td>
+            <td class="num">5.500.000</td>
+            <td class="num">5.000.000</td>
+            <td class="num">10.500.000</td>
+            <td class="num negative">+500.000</td>
+          </tr>
+          <tr>
+            <td class="label"><span class="pos-tag">P03</span>Tempat dan logistik</td>
+            <td class="num muted">4.000.000</td>
+            <td class="num">4.200.000</td>
+            <td class="num">4.000.000</td>
+            <td class="num">8.200.000</td>
+            <td class="num negative">+200.000</td>
+          </tr>
+          <tr>
+            <td class="label"><span class="pos-tag">P04</span>Coaching follow-up</td>
+            <td class="num muted">3.000.000</td>
+            <td class="num">3.000.000</td>
+            <td class="num">3.000.000</td>
+            <td class="num">6.000.000</td>
+            <td class="num">0</td>
+          </tr>
+          <tr>
+            <td class="label"><span class="pos-tag">P05</span>Overhead dan lain-lain</td>
+            <td class="num muted">3.000.000</td>
+            <td class="num">2.500.000</td>
+            <td class="num">3.000.000</td>
+            <td class="num">5.500.000</td>
+            <td class="num positive">-500.000</td>
+          </tr>
+          <tr class="total-row">
+            <td class="label">TOTAL</td>
+            <td class="num">40.000.000</td>
+            <td class="num">40.200.000</td>
+            <td class="num">40.000.000</td>
+            <td class="num">80.200.000</td>
+            <td class="num negative">+200.000</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="legend" style="margin-top: 14px;">
+        <span class="legend-item" style="color: var(--leaf); font-weight: 600;">Hijau · Saving dari plan</span>
+        <span class="legend-item" style="color: var(--coral); font-weight: 600;">Coral · Pengeluaran melebihi plan</span>
+      </div>
+    </section>
+
+    <!-- 03 · MARGIN CALCULATION -->
+    <section class="pm-section">
+      <div class="section-head">
+        <div>
+          <span class="section-num">03</span>
+          <h2 class="section-title">Perhitungan Margin</h2>
+        </div>
+        <span class="section-meta">Target margin program: 50%</span>
+      </div>
+      <p class="section-desc">Margin per batch dan keseluruhan program. Status menunjukkan posisi terhadap target 50%.</p>
+
+      <table class="budget-table">
+        <thead>
+          <tr>
+            <th style="width: 110px;">Batch</th>
+            <th class="num-col" style="width: 130px;">Pendapatan (IDR)</th>
+            <th class="num-col" style="width: 130px;">Biaya (IDR)</th>
+            <th class="num-col" style="width: 130px;">Margin (IDR)</th>
+            <th class="num-col" style="width: 110px;">Margin (%)</th>
+            <th>Status vs Target 50%</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="label">Batch 1 (aktual)</td>
+            <td class="num">80.000.000</td>
+            <td class="num">40.200.000</td>
+            <td class="num">39.800.000</td>
+            <td class="num">49,75%</td>
+            <td><span class="margin-status below">0,25% di bawah target</span></td>
+          </tr>
+          <tr>
+            <td class="label">Batch 2 (forecast)</td>
+            <td class="num">80.000.000</td>
+            <td class="num">40.000.000</td>
+            <td class="num">40.000.000</td>
+            <td class="num">50,00%</td>
+            <td><span class="margin-status ontarget">On target</span></td>
+          </tr>
+          <tr class="total-row">
+            <td class="label">PROGRAM TOTAL</td>
+            <td class="num">160.000.000</td>
+            <td class="num">80.200.000</td>
+            <td class="num">79.800.000</td>
+            <td class="num">49,88%</td>
+            <td><span class="margin-status below">0,12% di bawah target</span></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="disclaimer" style="margin: 18px 0 0; background: var(--mint-soft); border-left-color: var(--teal-brand);">
+        <strong style="color: var(--teal-brand);">Catatan analisis:</strong> Batch 1 sedikit di bawah target karena overrun di pengembangan materi (+500K) dan logistik (+200K), sebagian ter-offset oleh saving di overhead (-500K). Net varians Batch 1: +200K (0,5% dari plan). Forecast Batch 2 kembali on-target dengan asumsi tidak ada permintaan tambahan dari klien. PM akan tetap memantau ketat dan menyiapkan opsi recovery jika varians berlanjut.
+      </div>
+    </section>
+  </div>
+
+  <footer class="doc-foot">
+    Contoh referensi PM Sheet dan Budgeting Sheet untuk Asesmen Project Manager Rakamin Talent Solution. <br>
+    Adopt struktur dan format. Isi konten dengan keputusan dan analisis Anda sendiri dari kasus yang diberikan.
+  </footer>
+
+</div>
+
+<script>
+document.querySelectorAll('.tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+    document.querySelectorAll('.sheet').forEach(s => s.classList.remove('active'));
+    tab.classList.add('active');
+    document.getElementById(tab.dataset.sheet).classList.add('active');
+  });
+});
+</script>
+</body>
+</html>
